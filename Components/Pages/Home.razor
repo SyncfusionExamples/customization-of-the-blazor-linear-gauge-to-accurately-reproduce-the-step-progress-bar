@@ -1,7 +1,7 @@
 ﻿@page "/"
 
-<div align="center">
-    <SfLinearGauge Orientation="Orientation.Horizontal" Width="70%">
+<div class="gauge-container">
+    <SfLinearGauge Orientation="Orientation.Horizontal" Width="100%">
         <LinearGaugeAnnotations>
             <LinearGaugeAnnotation AxisValue="5" ZIndex="1" X="-30" Y="-80">
                 <ContentTemplate>
@@ -36,7 +36,7 @@
                 <LinearGaugeMajorTicks Height="0" />
                 <LinearGaugeMinorTicks Height="0" />
                 <LinearGaugeAxisLabelStyle Offset="24">
-                    <LinearGaugeAxisLabelFont FontFamily="inherit" Size="16px" />
+                    <LinearGaugeAxisLabelFont FontFamily="inherit" Size="14px" />
                 </LinearGaugeAxisLabelStyle>
                 <LinearGaugePointers>
                     <LinearGaugePointer PointerValue="5" Height="25" Width="25" Placement="Placement.Near" MarkerType="MarkerType.Image" ImageUrl="@("tick-icon.png")" />
@@ -55,6 +55,13 @@
         </LinearGaugeAxes>
     </SfLinearGauge>
 </div>
+
+<style>
+    .gauge-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+</style>
 
 @code {
     private void AxisLabelChange(AxisLabelRenderEventArgs args)

@@ -27,37 +27,34 @@ This sample includes:
 ## Prerequisites
 
 * [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Getting Started
+## How to run the project
 
-### Clone the Repository
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`LinearGaugeCustomization.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
-git https://github.com/SyncfusionExamples/customization-of-the-blazor-linear-gauge-to-accurately-reproduce-the-step-progress-bar.git
 cd customization-of-the-blazor-linear-gauge-to-accurately-reproduce-the-step-progress-bar
-```
-
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
-
-```bash
-# Restore dependencies
 dotnet restore
-
-# Run the project
 dotnet run
 ```
 
+Open the URL displayed in the terminal after the application starts.
+
 ## References
 
-**Documentation**: https://blazor.syncfusion.com/documentation/linear-gauge/getting-started-with-server-app
+**Documentation**: https://help.syncfusion.com/chart-sdk/blazor/linear-gauge/getting-started-with-server-app
 
 **Online examples**: https://blazor.syncfusion.com/demos/linear-gauge/step-progress-bar?theme=fluent2
